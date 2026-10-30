@@ -1,0 +1,33 @@
+{
+    "name": "imrdwi/share-card-renderer",
+    "description": "Renders fundraising share cards for Open Graph, Instagram feed, and Instagram Story with PHP GD, verified by golden-image tests.",
+    "type": "library",
+    "require": {
+        "php": "^8.3",
+        "ext-gd": "*"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ShareCard\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ShareCard\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --memory-limit=512M",
+        "lint": "pint --test",
+        "examples": "php bin/render-examples.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
