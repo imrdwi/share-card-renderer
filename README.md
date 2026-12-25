@@ -107,6 +107,6 @@ docker compose run --rm -e UPDATE_GOLDEN=1 app vendor/bin/phpunit
 
 ## Background
 
-I built share cards like these in production for a fundraising platform. This is a from-scratch rebuild with its own design, data, and code; nothing from that codebase is included. More of my work is at [rizkik.me](https://rizkik.me).
+I built share cards like these in production for a fundraising platform. This is a from-scratch rebuild with its own design, data, and code; nothing from that codebase is included. More of my work is at [rizki.me](https://rizki.me).
 
 Set in [IBM Plex Sans](https://github.com/IBM/plex), included under the SIL Open Font License ([`resources/fonts/OFL.txt`](resources/fonts/OFL.txt)).
